@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquette Portfolio</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- Script -->
+    <script src="./assets/js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+
+                <!-- Bouton du sous-menu -->
+                <li id="portfolio-btn"><a href="#portfolio">PORTFOLIO</a></li>
+
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </div>
+
+        <!-- Sous-menu (miniatures) -->
+        <div id="portfolio-submenu" class="portfolio-submenu">
+            <div id="submenuGrid" class="submenu-grid"></div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="parallax-bg" style="background-image: url('./assets/img/parallax1.jpg');"></div>
+        <div class="hero-content">
+            <h1>WEBSITE LOGO</h1>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section" id="about">
+        <div class="about-parallax" style="background-image: url('./assets/img/parallax2.jpg');"></div>
+        <div class="about-content">
+            <h2>ABOUT ME</h2>
+            <h3>I love photography</h3>
+            <p>We have created a fictional personal website...</p>
+
+            <div class="profile-section">
+                <div class="profile-image">
+                    <img src="./assets/img/avatar_hat.jpg">
+                </div>
+                <div class="profile-text">
+                    <h4 style="margin-bottom: 20px; color: #555;">My Name</h4>
+                    <p>Welcome to my website...</p>
+                </div>
+            </div>
+
+            <div class="skills">
+                <h4 style="text-align:center; margin-bottom: 30px; color: #555;">I'm really good at:</h4>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Photography</span><span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Web Design</span><span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Photoshop</span><span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio-section" id="portfolio">
+        <h2>PORTFOLIO</h2>
+
+        <!-- Grille principale -->
+        <div id="portfolioGrid" class="portfolio-grid"></div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+        <h2>CONTACT</h2>
+
+        <div class="contact-info">
+            <div class="contact-map"><img src="./assets/img/map.jpg"></div>
+            <div class="contact-details">
+                <div class="contact-item"><i class="fa-solid fa-location-dot"></i> Chicago, US</div>
+                <div class="contact-item"><i class="fa-solid fa-phone"></i> +00 151515</div>
+                <div class="contact-item"><i class="fa-regular fa-envelope"></i> mail@mail.com</div>
+            </div>
+        </div>
+
+        <form class="contact-form">
+            <div class="form-row">
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+            </div>
+            <textarea placeholder="Message" required></textarea>
+            <button type="submit">SEND MESSAGE</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-snapchat"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+        <p>Powered by <a href="#" style="color: white;">w3.css</a></p>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <button class="modal-nav modal-prev" id="modalPrev">&lt;</button>
+            <img src="" alt="" class="modal-image" id="modalImage">
+            <button class="modal-nav modal-next" id="modalNext">&gt;</button>
+            <div class="modal-text" id="modalText"></div>
+        </div>
+    </div>
+
+</body>
+
+</html>
